@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discussions
+    url: https://github.com/github/opensource.guide/discussions
+    about: For general questions or discussions about the Open Source Guides
+  - name: 📖 Read the Guides
+    url: https://opensource.guide/
+    about: Visit the Open Source Guides website

@@ -37,9 +37,23 @@ Before we get started, here are a few things we expect from you (and that you sh
 
 ## How to contribute
 
-If you'd like to contribute, start by searching through the [pull requests](https://github.com/github/opensource.guide/pulls) to see whether someone else has raised a similar idea or question.
+There are several ways you can contribute to the Open Source Guides:
 
-If you don't see your idea listed, and you think it fits into the goals of this guide, open a pull request.
+### Reporting bugs or requesting features
+
+If you've found a bug or have an idea for a new feature:
+
+1. Check [existing issues](https://github.com/github/opensource.guide/issues) to see if it's already been reported or requested
+2. If not, [open a new issue](https://github.com/github/opensource.guide/issues/new/choose) using the appropriate template:
+   * **Bug Report**: For reporting problems with the guides
+   * **Feature Request**: For suggesting new features or improvements
+
+### Contributing code or content
+
+If you'd like to contribute code or content changes:
+
+1. Start by searching through the [pull requests](https://github.com/github/opensource.guide/pulls) to see whether someone else has raised a similar idea or question
+2. If you don't see your idea listed, and you think it fits into the goals of this guide, open a pull request
 
 ## 💡 Quick Tip for Beginners
 
